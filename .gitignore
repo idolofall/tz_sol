@@ -1,5 +1,9 @@
 /dist
 /node_modules
-/src/generated
 *.tsbuildinfo
 .env
+
+/openspec/
+/.claude/skills/
+/TASK.md
+/CLAUDE.md
